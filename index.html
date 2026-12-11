@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="id">
-<head><script type='text/javascript' nonce='vuHfeWKIvcJnrPs/5rSIKQ==' src='https://contribution.usercontent.google.com/I4jV1lI53WKBMcBbWAuCXQzIOxZreOZ6AqwtrMIdzf_eXcx79rpAfOpWrund9w9dlT_MWQSeAsw_gJPHMvz_VPhGkjn5exY7InRlAXsBqtFvJs_ZGRs8AqKNq6ofsRMdYnYhhn_Hn9BpGJUEwbK5f9SKRgh4twLSJ1XF3XxKCDG3gAv5_h8X4Q2M0Z6J9inZx3Y0YFVY8mgjj5qvrvlJlit-SM9X_VNq3sYWrrE74wGN3gkW0AAecylZ2SAuUHENG4dSO5h5Tb9yFmu7EbMSmjREgyzdtb7PWk-J9YXqXuJLxLMhh1uR5KijWvd7eI6efj2W3kNAv1H9pmnQJjkebdiUIm6z4rzXGfeCq_HOAeUjWlmKr2kxahio0fJpXWjf-Xrix8mIzte9oRNXXMd-Z0tNu6Wr-Sh86BXkz-chhJtBHjnVF4qyj_6QeqGCbYrzEa_CaMrkO2N9hfuGUYOJ5sY4uXrrzFlrwF-8PwCXfHhUp7dd79Ry23fa9LvsuOfa5RqWsYl7QEzV1-Pdo69xXMBq_R3paye4pyYIVXchfzJtuu2sfvRKNxPoyfE662t_khb8sQFHCVaugz0WQquWSXBqUKeW7qUzOh1d9q6emqlJr5MGcZo76uq5XjwApdU3xrWl6x2uk2rR6UOa0qo05GQE3egebauPWGRm-1tZPo1mzrVFx-kCb4q2Y-Djly0_JDT9aBmAm_X6F396-d2s4yN5Fg'></script>
+<head><script type='text/javascript' nonce='T3sGAnvSSB4gODTD0HuI+Q==' src='https://contribution.usercontent.google.com/dcEahUECXf3LFoME0xGiHSjuAmQJKtTgEYxzApLBIgyxQJ40xPongET12JOmr7_wcow8cymTjGl7bVMGHSqOcagJY27jWVZGvzegr3vnSLDMsfdlEu-aN0u7s6IyoSX5NbLMiS0NFf2msu7njzMeV9bTQiKPw3zYsErJ9WHEFNNnmYnr0MgxW_bFspt8lYR_HXkBfVLSVwq7ra7WV7p6HkY7OZjpT1eL-eYsSMyVbCS2g7xuFAqlzRVmov4HPi2_YW0EiSFY8nA-UX2ngqLV_SP6XGDTgEyRA-1DT64zine273aE0b5JQ5OMXgp7L1gk_YvZU_45GTQDWV9-3-SCkJz1SnszfderDX-WOZQe5V4zA2ja4py6h4u5UWGNwV_BxckAmyAIfeTole6ZW7XCKmmOCbkmJ-KLiw1sn2gfPrbtMcd5aGjQ0CN6yiFVZgpObfaSLCIqb8TIq_0f2JkG_huV6NRzemgglK31zDbULNlj7PIYvQerD2IlpvX8FPOG2TkDXR07N9wUxbqMLtfcG-LMGvGqqx0zQdHAfqeZH-Yalf8H0pPv4IyzNeMzN07rPz9PDyked43rER1vvaMexcvJfAGKNGsgGs469l1b228Zp4mFrwNU6XKjdpKNsAlSuoXs8AYNlIsuR9b8hVOf8oH-Bw67L5-Kpg2ENh1-61LX9P_g4ybiZPqvb4wXchsPnphPtHB_-mnVpBYAtVk1oojE_g'></script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
   <meta name="theme-color" content="#140610" />
@@ -21,7 +21,6 @@
       --champagne-bright: #fff6e0;
       --text-white: #ffffff;
       --text-rose: #f4cfe2;
-      /* Variabel skala responsif dinamis (otomatis menghitung lebar & tinggi layar HP) */
       --pad-outer-x: clamp(8px, 2.8vw, 16px);
       --pad-outer-top: calc(clamp(8px, 2vh, 18px) + env(safe-area-inset-top));
       --pad-outer-bottom: calc(clamp(10px, 2.2vh, 20px) + env(safe-area-inset-bottom));
@@ -64,6 +63,7 @@
       z-index: 0;
     }
 
+    /* Kanvas Bintang Kelip Latar Belakang Luar */
     #bg-stars-canvas {
       position: fixed;
       inset: 0;
@@ -92,7 +92,6 @@
       animation: luxuryEntrance 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
     }
 
-    /* Di layar besar (Tablet / Desktop), tinggi bingkai proporsional tanpa memanjang berlebihan */
     @media (min-width: 520px) {
       .frame-outer-shell {
         min-height: auto;
@@ -114,22 +113,22 @@
       justify-content: space-between;
       border-radius: clamp(22px, 7.2vw, 34px);
       background:
-        radial-gradient(circle at 50% 12%, rgba(88, 28, 68, 0.8) 0%, rgba(32, 10, 25, 0.96) 55%, rgba(16, 4, 12, 0.99) 100%);
-      backdrop-filter: blur(26px);
-      -webkit-backdrop-filter: blur(26px);
+        radial-gradient(circle at 50% 12%, rgba(88, 28, 68, 0.78) 0%, rgba(32, 10, 25, 0.92) 55%, rgba(16, 4, 12, 0.96) 100%);
+      backdrop-filter: blur(22px);
+      -webkit-backdrop-filter: blur(22px);
       padding: clamp(24px, 3.6vh, 36px) clamp(14px, 4.5vw, 22px) clamp(18px, 2.8vh, 26px);
       overflow: hidden;
       box-shadow: inset 0 2px 18px rgba(255, 224, 240, 0.14);
     }
 
-    /* Kanvas Butiran Halus Bintang Bergerak Kesana-Kemari di Dalam Bingkai */
+    /* Kanvas Bintang Jatuh Menembus Bingkai + Butiran Bintang Bergerak di Dalam Bingkai (Tepat di Bawah Teks & Kartu) */
     #frame-dust-canvas {
       position: absolute;
       inset: 0;
       width: 100%;
       height: 100%;
       pointer-events: none;
-      z-index: 1;
+      z-index: 2;
     }
 
     /* Filigree Double Border di Dalam Bingkai */
@@ -139,7 +138,7 @@
       border: 1px solid rgba(246, 213, 148, 0.32);
       border-radius: clamp(18px, 6vw, 26px);
       pointer-events: none;
-      z-index: 2;
+      z-index: 1;
     }
     .inner-filigree::after {
       content: "";
@@ -155,7 +154,7 @@
       width: clamp(44px, 13vw, 58px);
       height: clamp(44px, 13vw, 58px);
       pointer-events: none;
-      z-index: 2;
+      z-index: 1;
       filter: drop-shadow(0 0 6px rgba(246, 213, 148, 0.4));
     }
     .corner-tl { top: clamp(8px, 2vw, 10px); left: clamp(8px, 2vw, 10px); }
@@ -166,7 +165,7 @@
     /* Stiker Karakter Mewah (Otomatis menyesuaikan lebar layar HP) */
     .character-sticker {
       position: absolute;
-      z-index: 4;
+      z-index: 5;
       pointer-events: none;
       filter:
         drop-shadow(0 8px 16px rgba(0, 0, 0, 0.65))
@@ -199,7 +198,7 @@
       50% { transform: translateY(-5px) rotate(4deg); }
     }
 
-    /* Bagian Profil Royal */
+    /* Bagian Profil Royal (Di atas kanvas bintang jatuh) */
     .profile-section {
       display: flex;
       flex-direction: column;
@@ -207,7 +206,7 @@
       text-align: center;
       margin-bottom: clamp(14px, 2.4vh, 22px);
       position: relative;
-      z-index: 3;
+      z-index: 4;
     }
 
     .crown-top {
@@ -306,7 +305,7 @@
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       animation: shimmerText 4.5s linear infinite;
-      margin-bottom: 3px;
+      margin-bottom: 4px;
       filter: drop-shadow(0 2px 10px rgba(255, 128, 185, 0.22));
     }
 
@@ -315,27 +314,10 @@
     }
 
     .subtitle {
-      font-size: clamp(0.78rem, 3.5vw, 0.88rem);
+      font-size: clamp(0.8rem, 3.6vw, 0.9rem);
       color: var(--text-rose);
       font-weight: 500;
       letter-spacing: 0.2px;
-      margin-bottom: clamp(10px, 1.5vh, 13px);
-    }
-
-    .portal-tag {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      padding: clamp(4px, 0.7vh, 5px) clamp(14px, 4vw, 18px);
-      border-radius: 999px;
-      background: linear-gradient(90deg, rgba(255, 128, 185, 0.16), rgba(246, 213, 148, 0.2), rgba(255, 128, 185, 0.16));
-      border: 1px solid rgba(246, 213, 148, 0.55);
-      color: var(--champagne-bright);
-      font-size: clamp(0.62rem, 2.7vw, 0.68rem);
-      font-weight: 700;
-      letter-spacing: 1.6px;
-      text-transform: uppercase;
-      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.22);
     }
 
     /* Garis Pemisah Mewah */
@@ -347,7 +329,7 @@
       margin: 0 auto clamp(14px, 2.1vh, 20px);
       width: 78%;
       position: relative;
-      z-index: 3;
+      z-index: 4;
       opacity: 0.85;
     }
     .luxury-divider span.line {
@@ -360,14 +342,14 @@
       font-size: 0.65rem;
     }
 
-    /* Daftar 3 Menu Utama */
+    /* Daftar 3 Menu Utama (Di atas kanvas bintang jatuh) */
     .menu-list {
       display: flex;
       flex-direction: column;
       gap: clamp(11px, 1.8vh, 15px);
       margin-bottom: clamp(16px, 2.5vh, 24px);
       position: relative;
-      z-index: 3;
+      z-index: 4;
     }
 
     .menu-card {
@@ -377,7 +359,7 @@
       gap: clamp(10px, 3vw, 14px);
       padding: clamp(12px, 1.8vh, 15px) clamp(12px, 3.2vw, 15px);
       border-radius: clamp(18px, 5vw, 22px);
-      background: linear-gradient(145deg, rgba(64, 21, 50, 0.78) 0%, rgba(30, 9, 24, 0.92) 100%);
+      background: linear-gradient(145deg, rgba(64, 21, 50, 0.82) 0%, rgba(30, 9, 24, 0.94) 100%);
       border: 1px solid rgba(255, 182, 217, 0.42);
       text-decoration: none;
       color: var(--text-white);
@@ -427,7 +409,7 @@
     @media (hover: hover) {
       .menu-card:hover {
         transform: translateY(-3px);
-        background: linear-gradient(145deg, rgba(84, 28, 66, 0.88), rgba(40, 12, 32, 0.95));
+        background: linear-gradient(145deg, rgba(84, 28, 66, 0.9), rgba(40, 12, 32, 0.96));
         border-color: var(--champagne);
         box-shadow: 0 16px 34px rgba(0, 0, 0, 0.6), 0 0 24px rgba(255, 128, 185, 0.38);
       }
@@ -544,12 +526,16 @@
       }
     }
 
-    /* Sosial Media (Instagram, YouTube, WhatsApp) */
+    /* Sosial Media & Footer (Di atas kanvas bintang jatuh) */
+    .bottom-wrap {
+      position: relative;
+      z-index: 4;
+    }
+
     .social-section {
       text-align: center;
       margin-bottom: clamp(14px, 2.2vh, 22px);
       position: relative;
-      z-index: 3;
     }
 
     .social-label {
@@ -572,7 +558,7 @@
       width: clamp(44px, 12vw, 50px);
       height: clamp(44px, 12vw, 50px);
       border-radius: 50%;
-      background: linear-gradient(145deg, rgba(64, 21, 50, 0.88), rgba(26, 8, 21, 0.96));
+      background: linear-gradient(145deg, rgba(64, 21, 50, 0.9), rgba(26, 8, 21, 0.97));
       border: 1.5px solid rgba(246, 213, 148, 0.55);
       display: flex;
       align-items: center;
@@ -613,7 +599,6 @@
       color: rgba(244, 207, 226, 0.72);
       line-height: 1.6;
       position: relative;
-      z-index: 3;
       padding-top: clamp(9px, 1.4vh, 12px);
       border-top: 1px solid rgba(246, 213, 148, 0.16);
     }
@@ -631,7 +616,7 @@
 
   <div class="frame-outer-shell">
     <main class="portal-frame" id="portal-frame">
-      <!-- Kanvas Butiran Halus Bintang Bergerak Kesana-Kemari di Dalam Bingkai -->
+      <!-- Kanvas Bintang Jatuh Menembus Bingkai + Butiran Bintang Bergerak (Di bawah teks & kartu) -->
       <canvas id="frame-dust-canvas"></canvas>
 
       <!-- Garis Filigree Ganda di Dalam Bingkai -->
@@ -737,9 +722,6 @@
 
           <h1 class="username">@Demoy025</h1>
           <p class="subtitle">Donet Jajan Demoy (Donatur Tampan)</p>
-          <div class="portal-tag">
-            <span>✦</span> VIP LUXURY PORTAL <span>✦</span>
-          </div>
         </header>
 
         <!-- Garis Pemisah Mewah -->
@@ -811,7 +793,7 @@
       </section>
 
       <!-- Bagian Bawah: Sosial Media & Footer -->
-      <div>
+      <div class="bottom-wrap">
         <section class="social-section" aria-label="Media Sosial Utama">
           <div class="social-label">Official Social Connect</div>
           <nav class="social-row">
@@ -844,19 +826,19 @@
 
         <footer class="footer">
           <div>Terhubung Secara Langsung • Hak Cipta Dilindungi</div>
-          <div>✦ Powered by <span>Demoy Luxury Portal</span> ✦</div>
+          <div>✦ Powered by <span>Miauw</span> ✦</div>
         </footer>
       </div>
     </main>
   </div>
 
   <script>
-    // 1. Butiran Bintang Halus Bergerak Kesana-Kemari di Dalam Bingkai (Otomatis menyesuaikan luas bingkai HP)
-    (function initInnerFrameStarDust() {
+    // 1. Butiran Bintang Bergerak Kesana-Kemari + Bintang Jatuh Menembus Bingkai (Tepat di Bawah Teks & Kartu)
+    (function initInnerFrameEffects() {
       const frame = document.getElementById('portal-frame');
       const canvas = document.getElementById('frame-dust-canvas');
       const ctx = canvas.getContext('2d');
-      let w = 0, h = 0, particles = [];
+      let w = 0, h = 0, particles = [], frameShootingStars = [];
 
       function resizeFrameCanvas() {
         const rect = frame.getBoundingClientRect();
@@ -902,6 +884,20 @@
         }
       }
 
+      function spawnFrameShootingStar() {
+        const fromRight = Math.random() > 0.25;
+        frameShootingStars.push({
+          x: fromRight ? w + 30 + Math.random() * 60 : -30 - Math.random() * 40,
+          y: Math.random() * (h * 0.45) - 20,
+          len: Math.random() * 85 + 65,
+          speed: Math.random() * 4.5 + 4.8,
+          angle: fromRight ? Math.PI * 0.72 : Math.PI * 0.28,
+          alpha: 0.95,
+          size: Math.random() * 1.4 + 1.1,
+          isPink: Math.random() > 0.45
+        });
+      }
+
       function drawSparkleCross(x, y, r, color, alpha) {
         ctx.save();
         ctx.globalAlpha = alpha;
@@ -919,9 +915,10 @@
         ctx.restore();
       }
 
-      function animateFrameDust() {
+      function animateFrameEffects() {
         ctx.clearRect(0, 0, w, h);
 
+        // A. Butiran bintang bergerak kesana-kemari di dalam bingkai
         for (let p of particles) {
           const currentAngle = Math.atan2(p.vy, p.vx) + p.turnRate;
           const speed = Math.hypot(p.vx, p.vy);
@@ -963,7 +960,51 @@
           }
         }
 
-        requestAnimationFrame(animateFrameDust);
+        // B. Bintang jatuh melintas menembus area dalam bingkai (di bawah teks & kartu)
+        if (Math.random() < 0.024 && frameShootingStars.length < 3) {
+          spawnFrameShootingStar();
+        }
+
+        for (let i = frameShootingStars.length - 1; i >= 0; i--) {
+          const st = frameShootingStars[i];
+          st.x += Math.cos(st.angle) * st.speed;
+          st.y += Math.sin(st.angle) * st.speed;
+
+          const tailX = st.x - Math.cos(st.angle) * st.len;
+          const tailY = st.y - Math.sin(st.angle) * st.len;
+
+          if (tailY > h + 50 || tailX < -90 || tailX > w + 90) {
+            frameShootingStars.splice(i, 1);
+            continue;
+          }
+
+          ctx.save();
+          const grad = ctx.createLinearGradient(st.x, st.y, tailX, tailY);
+          grad.addColorStop(0, `rgba(255, 252, 240, ${st.alpha})`);
+          grad.addColorStop(0.35, st.isPink
+            ? `rgba(255, 145, 200, ${st.alpha * 0.72})`
+            : `rgba(246, 213, 148, ${st.alpha * 0.72})`);
+          grad.addColorStop(1, 'rgba(255, 128, 185, 0)');
+
+          ctx.beginPath();
+          ctx.moveTo(st.x, st.y);
+          ctx.lineTo(tailX, tailY);
+          ctx.strokeStyle = grad;
+          ctx.lineWidth = st.size;
+          ctx.lineCap = 'round';
+          ctx.shadowBlur = 10;
+          ctx.shadowColor = st.isPink ? '#ff80b9' : '#f6d594';
+          ctx.stroke();
+
+          // Kepala bintang jatuh berkilau
+          ctx.beginPath();
+          ctx.arc(st.x, st.y, st.size * 1.15, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(255, 255, 255, ${st.alpha})`;
+          ctx.fill();
+          ctx.restore();
+        }
+
+        requestAnimationFrame(animateFrameEffects);
       }
 
       if (window.ResizeObserver) {
@@ -975,7 +1016,8 @@
         window.visualViewport.addEventListener('resize', resizeFrameCanvas, { passive: true });
       }
       resizeFrameCanvas();
-      animateFrameDust();
+      spawnFrameShootingStar();
+      animateFrameEffects();
     })();
 
     // 2. Efek Bintang Kelip & Bintang Jatuh di Latar Luar
